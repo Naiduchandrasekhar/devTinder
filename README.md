@@ -92,40 +92,46 @@ text
 
 </div>
 
-🎮 GRAND THEFT AUTO V — DEVELOPER MODE
+🎮 PAC-MAN — DEVELOPER MODE
 
 <div align="center">
 
-<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/gta-v-grand-theft-auto.gif" width="100%" alt="GTA V Gaming Animation"/>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pacmania.gif" width="75%" alt="Animated Pac-Man Arcade Game"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PLAYER-CHANDRA%20SEKHAR-00C853?style=for-the-badge" alt="Player Name"/>
+<img src="https://img.shields.io/badge/PLAYER-CHANDRA%20SEKHAR-FFD700?style=for-the-badge&logoColor=black" alt="Player Name"/>
 
-<img src="https://img.shields.io/badge/MISSION-LEARN%20NODE.JS-blue?style=for-the-badge" alt="Current Mission"/>
+<img src="https://img.shields.io/badge/GAME-NODE.JS%20ADVENTURE-00C853?style=for-the-badge" alt="Game"/>
 
-<img src="https://img.shields.io/badge/LEVEL-BACKEND%20DEVELOPER-FF9800?style=for-the-badge" alt="Developer Level"/>
+<img src="https://img.shields.io/badge/LEVEL-BACKEND%20DEVELOPER-FF9800?style=for-the-badge" alt="Level"/>
 
 <br/><br/>
 
-🎯 CURRENT MISSION
+🟡 THE MISSION
 
-Master Node.js → Build REST APIs → Learn Databases → Become a Full Stack Developer
+Eat Bugs. Fix Bugs. Build Features. Repeat!
 
 <br/>
 
-🏆 MISSION STATUS
+🏆 GAME PROGRESS
 Mission	Status
-Learn JavaScript	🔄 In Progress
-Master Node.js	🔄 In Progress
-Explore Express.js	🔄 In Progress
-Build REST APIs	🎯 Next Mission
-Learn MongoDB	🔒 Upcoming
-Build Full Stack Apps	🔒 Upcoming
+JavaScript Fundamentals	🔄 In Progress
+Node.js Fundamentals	🔄 In Progress
+Express.js	🔄 In Progress
+REST API Development	🎯 Next Level
+MongoDB	🔒 Upcoming
+Full Stack Projects	🔒 Upcoming
 
 <br/>
 
-🚀 No shortcuts. No cheats. Just coding, learning, and leveling up!
+👾 DEVELOPER POWER-UPS
+
+💛 JavaScript → ⚡ Node.js → 🚀 Express.js → 🍃 MongoDB
+
+<br/>
+
+GAME OVER? NEVER! KEEP CODING! 🎮
 
 </div>
 
