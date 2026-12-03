@@ -1,20 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c7744&text=Node.js%20Learning%20Journey&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=My%20Journey%20Into%20Backend%20Development&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c7744&text=Node.js%20Learning%20Journey&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=My%20Journey%20Into%20Backend%20Development&descAlignY=58&animation=fadeIn" width="100%" alt="Node.js Learning Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Welcome+to+My+Learning+Journey!;Exploring+Node.js+%26+Express.js;Learning+Backend+Development;Building+Something+New+Every+Day!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=Welcome+to+My+Learning+Journey!;Exploring+Node.js+%26+Express.js;Learning+Backend+Development;Building+Something+New+Every+Day!" alt="Animated Learning Text"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-Backend%20Development-00C853?style=for-the-badge&logo=serverless&logoColor=white" /> <img src="https://img.shields.io/badge/STATUS-Currently%20Learning-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FOCUS-Backend%20Development-00C853?style=for-the-badge&logo=serverless&logoColor=white" alt="Backend Development"/>
+
+<img src="https://img.shields.io/badge/STATUS-Currently%20Learning-blue?style=for-the-badge" alt="Learning Status"/>
 
 </div>
 
 👨‍💻 About This Repository
 
-Welcome to my Node.js Learning Journey!
+Welcome to my Node.js Learning Journey! 🚀
 
 This repository is my personal learning space where I document everything I'm learning about Node.js and backend development.
 
@@ -25,23 +27,29 @@ Here you'll find:
 🚀 Express.js implementations.
 🔥 Hands-on coding exercises.
 🧠 Important concepts and explanations.
-🌱 Learning something new every day. Writing code, solving problems, and growing as a developer!
+🌱 New concepts I'm exploring every day.
+
+Learning something new every day. Writing code, solving problems, and growing as a developer!
+
 🧰 My Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=javascript,nodejs,express,mongodb,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=javascript,nodejs,express,mongodb,git,github,vscode&theme=dark" alt="My Tech Stack"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=flat-square&logo=javascript" /> <img src="https://img.shields.io/badge/Node.js-Runtime-green?style=flat-square&logo=nodedotjs" /> <img src="https://img.shields.io/badge/Express.js-Framework-black?style=flat-square&logo=express" /> <img src="https://img.shields.io/badge/Git-Version%20Control-orange?style=flat-square&logo=git" />
+<img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=flat-square&logo=javascript" alt="JavaScript"/>
+
+<img src="https://img.shields.io/badge/Node.js-Runtime-green?style=flat-square&logo=nodedotjs" alt="Node.js"/>
+
+<img src="https://img.shields.io/badge/Express.js-Framework-black?style=flat-square&logo=express" alt="Express.js"/>
+
+<img src="https://img.shields.io/badge/Git-Version%20Control-orange?style=flat-square&logo=git" alt="Git"/>
 
 </div>
 
 📚 Learning Roadmap
-
-<div align="center">
-
 No.	Learning Topics	Progress
 01	🟨 JavaScript Fundamentals	🔄 Learning
 02	🟢 Node.js Fundamentals	🔄 Learning
@@ -55,9 +63,6 @@ No.	Learning Topics	Progress
 10	🍃 MongoDB	🎯 Upcoming
 11	🔐 Authentication	🎯 Upcoming
 12	🏗️ Backend Projects	🎯 Upcoming
-
-</div>
-
 📂 Repository Structure
 text
 📦 Node.js-Learning
@@ -79,21 +84,48 @@ text
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Naiduchandrasekhar&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naiduchandrasekhar&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=Naiduchandrasekhar&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" alt="GitHub Statistics"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Naiduchandrasekhar&theme=chartreuse-dark&hide_border=true&background=0D1117" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=Naiduchandrasekhar&theme=chartreuse-dark&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 
 </div>
 
-🐍 My Contribution Activity
+🎮 GRAND THEFT AUTO V — DEVELOPER MODE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Naiduchandrasekhar/Naiduchandrasekhar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/gta-v-grand-theft-auto.gif" width="100%" alt="GTA V Gaming Animation"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PLAYER-CHANDRA%20SEKHAR-00C853?style=for-the-badge" alt="Player Name"/>
+
+<img src="https://img.shields.io/badge/MISSION-LEARN%20NODE.JS-blue?style=for-the-badge" alt="Current Mission"/>
+
+<img src="https://img.shields.io/badge/LEVEL-BACKEND%20DEVELOPER-FF9800?style=for-the-badge" alt="Developer Level"/>
+
+<br/><br/>
+
+🎯 CURRENT MISSION
+
+Master Node.js → Build REST APIs → Learn Databases → Become a Full Stack Developer
+
+<br/>
+
+🏆 MISSION STATUS
+Mission	Status
+Learn JavaScript	🔄 In Progress
+Master Node.js	🔄 In Progress
+Explore Express.js	🔄 In Progress
+Build REST APIs	🎯 Next Mission
+Learn MongoDB	🔒 Upcoming
+Build Full Stack Apps	🔒 Upcoming
+
+<br/>
+
+🚀 No shortcuts. No cheats. Just coding, learning, and leveling up!
 
 </div>
 
@@ -109,7 +141,7 @@ text
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00FF88&center=true&vCenter=true&width=600&lines=Code+%E2%86%92+Learn+%E2%86%92+Practice+%E2%86%92+Improve;Never+Stop+Learning!;Consistency+Creates+Success!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00FF88&center=true&vCenter=true&width=650&lines=Code+%E2%86%92+Learn+%E2%86%92+Practice+%E2%86%92+Improve;Never+Stop+Learning!;Consistency+Creates+Success!" alt="Learning Philosophy Animation"/>
 
 <br/><br/>
 
@@ -129,10 +161,10 @@ Let's learn, build, and grow together! 💚
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Naiduchandrasekhar&style=for-the-badge&color=00C853&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Naiduchandrasekhar&style=for-the-badge&color=00C853&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c7744,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c7744,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer Banner"/>
 
 </div>
