@@ -66,6 +66,9 @@ No.	Learning Topics	Progress
 📂 Repository Structure
 text
 📦 Node.js-Learning
+ ┣ 📂 .github
+ ┃ ┗ 📂 workflows
+ ┃   ┗ 📄 pacman.yml
  ┣ 📂 JavaScript-Basics
  ┃ ┗ 📄 JavaScript-Notes.pdf
  ┣ 📂 NodeJS-Fundamentals
@@ -92,15 +95,15 @@ text
 
 </div>
 
-🎮 PAC-MAN — DEVELOPER MODE
+👾 PAC-MAN — MY CONTRIBUTION GAME
 
 <div align="center">
 
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pacmania.gif" width="75%" alt="Animated Pac-Man Arcade Game"/>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naiduchandrasekhar/Node.js-Learning/output/pacman-contribution-graph-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Naiduchandrasekhar/Node.js-Learning/output/pacman-contribution-graph.svg"> <img alt="Pac-Man Contribution Animation" src="https://raw.githubusercontent.com/Naiduchandrasekhar/Node.js-Learning/output/pacman-contribution-graph.svg" width="100%"> </picture>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PLAYER-CHANDRA%20SEKHAR-FFD700?style=for-the-badge&logoColor=black" alt="Player Name"/>
+<img src="https://img.shields.io/badge/PLAYER-CHANDRA%20SEKHAR-FFD700?style=for-the-badge" alt="Player"/>
 
 <img src="https://img.shields.io/badge/GAME-NODE.JS%20ADVENTURE-00C853?style=for-the-badge" alt="Game"/>
 
@@ -108,30 +111,9 @@ text
 
 <br/><br/>
 
-🟡 THE MISSION
+🟡 EAT BUGS. FIX BUGS. BUILD FEATURES.
 
-Eat Bugs. Fix Bugs. Build Features. Repeat!
-
-<br/>
-
-🏆 GAME PROGRESS
-Mission	Status
-JavaScript Fundamentals	🔄 In Progress
-Node.js Fundamentals	🔄 In Progress
-Express.js	🔄 In Progress
-REST API Development	🎯 Next Level
-MongoDB	🔒 Upcoming
-Full Stack Projects	🔒 Upcoming
-
-<br/>
-
-👾 DEVELOPER POWER-UPS
-
-💛 JavaScript → ⚡ Node.js → 🚀 Express.js → 🍃 MongoDB
-
-<br/>
-
-GAME OVER? NEVER! KEEP CODING! 🎮
+Code → Debug → Learn → Repeat! 🚀
 
 </div>
 
