@@ -45,6 +45,11 @@ app.post("/userData", (req, res) => {
   res.send("User Details received successfully!");
 });
 
+app.delete("/deleteUser", (req, res) => {
+  console.log("User deleted successfully!");
+  res.send("User deleted successfully!");
+});
+
 // This is the default route or fallback route.
 // If no route above matches the requested URL, this route handles it.
 // Keep this route at the bottom of your code.
