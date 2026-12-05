@@ -12,9 +12,9 @@ app.use(
   (req, res, next) => {
     // First middleware function
     console.log("Route 1 accessed!");
-
+    res.send("Route 1 first response");
     // next() tells Express to move to the next middleware function.
-    next();
+    // next();
   },
 
   (req, res, next) => {
@@ -43,3 +43,5 @@ app.use(
 app.listen(7777, () => {
   console.log("Server is running on port 7777");
 });
+
+

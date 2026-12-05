@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node src/app.js",
-    "dev": "nodemon src/multipleRoutes.js"
+    "start": "node src/middleware.js",
+    "dev": "nodemon src/middleware.js"
   },
   "keywords": [],
   "author": "",
