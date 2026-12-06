@@ -9,6 +9,7 @@ app.use("/test", (req, res) => {
   res.send("Test the server!");
 });
 
+
 // This route handles all requests that start with /namaste.
 // It sends a welcome message as the response.
 app.use("/namaste", (req, res) => {

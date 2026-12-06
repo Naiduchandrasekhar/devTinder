@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node src/middleware.js",
-    "dev": "nodemon src/middleware.js"
+    "start": "node src/errorHandling.js",
+    "dev": "nodemon src/errorHandling.js"
   },
   "keywords": [],
   "author": "",
