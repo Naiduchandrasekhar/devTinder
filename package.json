@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node src/databaseApp.js",
-    "dev": "nodemon src/databaseApp.js"
+    "start": "node src/tinderApi.js",
+    "dev": "nodemon src/tinderApi.js"
   },
   "keywords": [],
   "author": "",
