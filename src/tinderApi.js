@@ -1,21 +1,63 @@
 const express = require("express");
 const app = express();
+const bcrypt = require("bcrypt");
 const connectDB = require("./config/database");
 const User = require("./models/user");
-app.use(express.json());
+const { validateSignUpData } = require("./utils/validation");
 
+app.use(express.json());
 
 // POST - Creates and saves a new user
 app.post("/signup", async (req, res) => {
-  // Handle signup logic here
-  const data = req.body;
+  validateSignUpData(req);
+
+  const {
+    firstName,
+    lastName,
+    email,
+    password,
+    age,
+    gender,
+    about,
+    phoneNumber,
+    photoUrl,
+    hobbies,
+  } = req.body;
+  const hashedPassword = await bcrypt.hash(password, 10);
+
   try {
-    const user = new User(data);
+    const user = new User({
+      firstName,
+      lastName,
+      email,
+      password: hashedPassword,
+      age,
+      gender,
+      phoneNumber,
+      photoUrl,
+    });
     await user.save();
     res.send("User saved successfully!");
   } catch (error) {
-    console.error("Error saving user:", error);
-    res.status(500).send("Error saving user");
+    res.status(500).send("Error saving" + error.message);
+  }
+});
+
+app.post("/login", async (req, res) => {
+  const { email, password } = req.body;
+  try {
+    const isUser = await User.findOne({ email });
+    if (!isUser) {
+      throw new Error("Invalid Credentials");
+    }
+    const isPasswordValid = await bcrypt.compare(password, isUser.password);
+    if (!isPasswordValid) {
+      throw new Error("Password is invalid");
+    } else {
+      res.send("You have Login successfully");
+    }
+  } catch (error) {
+    res.status(400).send("Error :" + error.message);
   }
 });
 
@@ -62,17 +104,27 @@ app.get("/getUserByEmail", async (req, res) => {
 app.patch("/updateUser", async (req, res) => {
   const user = req.body.userId;
   const updatedData = req.body.updatedData;
+
   try {
-    const updatesUser = await User.findByIdAndUpdate(user, updatedData);
-    res.send("User updated successfully");
+    const allowedUpdates = ["about", "lastName", "photoUrl", "hobbies"];
+
+    const isUpdateAllowed = Object.keys(updatedData).every((k) =>
+      allowedUpdates.includes(k),
+    );
+    if (!isUpdateAllowed) {
+      throw new Error("Update Not Allowed");
+    }
+
+    const updatesUser = await User.findByIdAndUpdate(user, updatedData, {
+      runValidators: true,
+    });
     if (!updatesUser) {
       return res.status(404).send("User not found");
     } else {
       res.send("User updated successfully");
     }
   } catch (error) {
-    console.error("Error updating user:", error);
-    res.status(500).send("Error updating user");
+    res.status(500).send("Error updating user " + error.message);
   }
 });
 
