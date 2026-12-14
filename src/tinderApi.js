@@ -1,11 +1,14 @@
 const express = require("express");
 const app = express();
 const bcrypt = require("bcrypt");
+const jwt = require("jsonwebtoken");
+const cookieParser = require("cookie-parser");
 const connectDB = require("./config/database");
 const User = require("./models/user");
 const { validateSignUpData } = require("./utils/validation");
 
 app.use(express.json());
+app.use(cookieParser());
 
 // POST - Creates and saves a new user
 app.post("/signup", async (req, res) => {
@@ -54,10 +57,32 @@ app.post("/login", async (req, res) => {
     if (!isPasswordValid) {
       throw new Error("Password is invalid");
     } else {
+      const token = jwt.sign({ _id: isUser._id }, "devTinder@123");
+      res.cookie("token", token);
       res.send("You have Login successfully");
     }
   } catch (error) {
     res.status(400).send("Error :" + error.message);
+  }
+});
+
+app.get("/profile", async (req, res) => {
+  try {
+    const cookies = req.cookies;
+    const { token } = cookies;
+    if(!token){
+      throw new Error(" Token expired please login");
+    }
+    const decodedMessage = jwt.verify(token, "devTinder@123");
+    const { _id } = decodedMessage;
+    const user = await User.findById(_id);
+    if(!user){
+      res.send("No user found with the given email");
+    } else {
+      res.send(user);
+    }
+  } catch (error) {
+    res.status(500).send("error profile" + error.message);
   }
 });
 
