@@ -6,6 +6,8 @@ const cookieParser = require("cookie-parser");
 const connectDB = require("./config/database");
 const User = require("./models/user");
 const { validateSignUpData } = require("./utils/validation");
+const { userAuth } = require("./Middleware/auth");
+const user = require("./models/user");
 
 app.use(express.json());
 app.use(cookieParser());
@@ -53,12 +55,14 @@ app.post("/login", async (req, res) => {
     if (!isUser) {
       throw new Error("Invalid Credentials");
     }
-    const isPasswordValid = await bcrypt.compare(password, isUser.password);
+    const isPasswordValid = await isUser.validatePassword(password)
     if (!isPasswordValid) {
       throw new Error("Password is invalid");
     } else {
-      const token = jwt.sign({ _id: isUser._id }, "devTinder@123");
-      res.cookie("token", token);
+      const token = await isUser.getJWT()
+      res.cookie("token", token, {
+        expires: new Date(Date.now() + 8 * 3600000),
+      });
       res.send("You have Login successfully");
     }
   } catch (error) {
@@ -66,23 +70,24 @@ app.post("/login", async (req, res) => {
   }
 });
 
-app.get("/profile", async (req, res) => {
+app.get("/profile", userAuth, async (req, res) => {
   try {
-    const cookies = req.cookies;
-    const { token } = cookies;
-    if(!token){
-      throw new Error(" Token expired please login");
-    }
-    const decodedMessage = jwt.verify(token, "devTinder@123");
-    const { _id } = decodedMessage;
-    const user = await User.findById(_id);
-    if(!user){
-      res.send("No user found with the given email");
-    } else {
-      res.send(user);
-    }
+    const user = req.user;
+    res.send(user);
   } catch (error) {
     res.status(500).send("error profile" + error.message);
+  }
+});
+
+app.get("/sentConnectionRequest", userAuth, async (req, res) => {
+  try {
+    const user = req.user;
+    if (!user) {
+      throw new Error(" Error in user");
+    }
+    res.send(user.firstName + " sent you a connection request");
+  } catch (error) {
+    res.status(400).send("error in" + error.message);
   }
 });
 
