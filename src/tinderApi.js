@@ -7,89 +7,16 @@ const connectDB = require("./config/database");
 const User = require("./models/user");
 const { validateSignUpData } = require("./utils/validation");
 const { userAuth } = require("./Middleware/auth");
-const user = require("./models/user");
+const authRouter = require("./router/auth");
+const requestRouter = require("./router/request");
+const profileRouter = require("./router/profile");
 
 app.use(express.json());
 app.use(cookieParser());
 
-// POST - Creates and saves a new user
-app.post("/signup", async (req, res) => {
-  validateSignUpData(req);
-
-  const {
-    firstName,
-    lastName,
-    email,
-    password,
-    age,
-    gender,
-    about,
-    phoneNumber,
-    photoUrl,
-    hobbies,
-  } = req.body;
-  const hashedPassword = await bcrypt.hash(password, 10);
-
-  try {
-    const user = new User({
-      firstName,
-      lastName,
-      email,
-      password: hashedPassword,
-      age,
-      gender,
-      phoneNumber,
-      photoUrl,
-    });
-    await user.save();
-    res.send("User saved successfully!");
-  } catch (error) {
-    res.status(500).send("Error saving" + error.message);
-  }
-});
-
-app.post("/login", async (req, res) => {
-  const { email, password } = req.body;
-  try {
-    const isUser = await User.findOne({ email });
-    if (!isUser) {
-      throw new Error("Invalid Credentials");
-    }
-    const isPasswordValid = await isUser.validatePassword(password)
-    if (!isPasswordValid) {
-      throw new Error("Password is invalid");
-    } else {
-      const token = await isUser.getJWT()
-      res.cookie("token", token, {
-        expires: new Date(Date.now() + 8 * 3600000),
-      });
-      res.send("You have Login successfully");
-    }
-  } catch (error) {
-    res.status(400).send("Error :" + error.message);
-  }
-});
-
-app.get("/profile", userAuth, async (req, res) => {
-  try {
-    const user = req.user;
-    res.send(user);
-  } catch (error) {
-    res.status(500).send("error profile" + error.message);
-  }
-});
-
-app.get("/sentConnectionRequest", userAuth, async (req, res) => {
-  try {
-    const user = req.user;
-    if (!user) {
-      throw new Error(" Error in user");
-    }
-    res.send(user.firstName + " sent you a connection request");
-  } catch (error) {
-    res.status(400).send("error in" + error.message);
-  }
-});
+app.use("/", authRouter);
+app.use("/", requestRouter);
+app.use("/", profileRouter);
 
 // GET - Fetches all users from the database
 app.get("/getAllUsers", async (req, res) => {
