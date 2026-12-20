@@ -1,4 +1,4 @@
-const mongoose = require("mongoose")
+const mongoose = require("mongoose");
 
 const connectionRequestSchema = new mongoose.Schema(
   {
@@ -14,7 +14,7 @@ const connectionRequestSchema = new mongoose.Schema(
       type: String,
       required: true,
       enum: {
-        values: ["interested", "ignore", "accepted", "rejected"],
+        values: ["interested", "ignored", "accepted", "rejected"],
         message: (props) => `${props.value} is incorrect status type`,
       },
     },
@@ -22,7 +22,7 @@ const connectionRequestSchema = new mongoose.Schema(
   { timestamps: true },
 );
 
-connectionRequestSchema.index({ fromUserId: 1, toUserId: 1})
+connectionRequestSchema.index({ fromUserId: 1, toUserId: 1 });
 
 connectionRequestSchema.pre("save", async function () {
   const user = this;
@@ -32,4 +32,4 @@ connectionRequestSchema.pre("save", async function () {
   }
 });
 
-module.exports = mongoose.model("connectionRequest" , connectionRequestSchema)
+module.exports = mongoose.model("connectionRequest", connectionRequestSchema);
